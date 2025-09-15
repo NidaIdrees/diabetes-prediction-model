@@ -12,6 +12,13 @@ This project predicts whether a person is likely to have diabetes based on certa
 
 ---
 
+## 📸 Screen Shots
+
+<img width="1920" height="1021" alt="image" src="https://github.com/user-attachments/assets/46a38f7b-4209-4c58-840e-6fe3a937302f" />
+<img width="1920" height="1012" alt="image" src="https://github.com/user-attachments/assets/140ebbc5-5758-49e3-96ab-37d31954e7cf" />
+
+---
+
 ## 📂 Project Structure
 ├── diabetes.csv # Dataset used for training/testing
 ├── diabetes_prediction.py # Main Python script
